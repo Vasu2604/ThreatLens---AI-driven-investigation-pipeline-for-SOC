@@ -1,0 +1,47 @@
+[
+  {
+    "incident_type": "brute_force",
+    "steps": [
+      "Investigate brute_force",
+      "Contain brute_force",
+      "Remediate brute_force",
+      "Monitor post-remediation"
+    ]
+  },
+  {
+    "incident_type": "ransomware",
+    "steps": [
+      "Investigate ransomware",
+      "Contain ransomware",
+      "Remediate ransomware",
+      "Monitor post-remediation"
+    ]
+  },
+  {
+    "incident_type": "phishing",
+    "steps": [
+      "Investigate phishing",
+      "Contain phishing",
+      "Remediate phishing",
+      "Monitor post-remediation"
+    ]
+  },
+  {
+    "incident_type": "data_exfiltration",
+    "steps": [
+      "Investigate data_exfiltration",
+      "Contain data_exfiltration",
+      "Remediate data_exfiltration",
+      "Monitor post-remediation"
+    ]
+  },
+  {
+    "incident_type": "lateral_movement",
+    "steps": [
+      "Investigate lateral_movement",
+      "Contain lateral_movement",
+      "Remediate lateral_movement",
+      "Monitor post-remediation"
+    ]
+  }
+]

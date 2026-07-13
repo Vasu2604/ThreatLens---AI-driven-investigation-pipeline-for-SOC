@@ -1,0 +1,162 @@
+[
+  {
+    "technique_id": "T1001",
+    "name": "MITRE Technique 1"
+  },
+  {
+    "technique_id": "T1002",
+    "name": "MITRE Technique 2"
+  },
+  {
+    "technique_id": "T1003",
+    "name": "MITRE Technique 3"
+  },
+  {
+    "technique_id": "T1004",
+    "name": "MITRE Technique 4"
+  },
+  {
+    "technique_id": "T1005",
+    "name": "MITRE Technique 5"
+  },
+  {
+    "technique_id": "T1006",
+    "name": "MITRE Technique 6"
+  },
+  {
+    "technique_id": "T1007",
+    "name": "MITRE Technique 7"
+  },
+  {
+    "technique_id": "T1008",
+    "name": "MITRE Technique 8"
+  },
+  {
+    "technique_id": "T1009",
+    "name": "MITRE Technique 9"
+  },
+  {
+    "technique_id": "T1010",
+    "name": "MITRE Technique 10"
+  },
+  {
+    "technique_id": "T1011",
+    "name": "MITRE Technique 11"
+  },
+  {
+    "technique_id": "T1012",
+    "name": "MITRE Technique 12"
+  },
+  {
+    "technique_id": "T1013",
+    "name": "MITRE Technique 13"
+  },
+  {
+    "technique_id": "T1014",
+    "name": "MITRE Technique 14"
+  },
+  {
+    "technique_id": "T1015",
+    "name": "MITRE Technique 15"
+  },
+  {
+    "technique_id": "T1016",
+    "name": "MITRE Technique 16"
+  },
+  {
+    "technique_id": "T1017",
+    "name": "MITRE Technique 17"
+  },
+  {
+    "technique_id": "T1018",
+    "name": "MITRE Technique 18"
+  },
+  {
+    "technique_id": "T1019",
+    "name": "MITRE Technique 19"
+  },
+  {
+    "technique_id": "T1020",
+    "name": "MITRE Technique 20"
+  },
+  {
+    "technique_id": "T1021",
+    "name": "MITRE Technique 21"
+  },
+  {
+    "technique_id": "T1022",
+    "name": "MITRE Technique 22"
+  },
+  {
+    "technique_id": "T1023",
+    "name": "MITRE Technique 23"
+  },
+  {
+    "technique_id": "T1024",
+    "name": "MITRE Technique 24"
+  },
+  {
+    "technique_id": "T1025",
+    "name": "MITRE Technique 25"
+  },
+  {
+    "technique_id": "T1026",
+    "name": "MITRE Technique 26"
+  },
+  {
+    "technique_id": "T1027",
+    "name": "MITRE Technique 27"
+  },
+  {
+    "technique_id": "T1028",
+    "name": "MITRE Technique 28"
+  },
+  {
+    "technique_id": "T1029",
+    "name": "MITRE Technique 29"
+  },
+  {
+    "technique_id": "T1030",
+    "name": "MITRE Technique 30"
+  },
+  {
+    "technique_id": "T1031",
+    "name": "MITRE Technique 31"
+  },
+  {
+    "technique_id": "T1032",
+    "name": "MITRE Technique 32"
+  },
+  {
+    "technique_id": "T1033",
+    "name": "MITRE Technique 33"
+  },
+  {
+    "technique_id": "T1034",
+    "name": "MITRE Technique 34"
+  },
+  {
+    "technique_id": "T1035",
+    "name": "MITRE Technique 35"
+  },
+  {
+    "technique_id": "T1036",
+    "name": "MITRE Technique 36"
+  },
+  {
+    "technique_id": "T1037",
+    "name": "MITRE Technique 37"
+  },
+  {
+    "technique_id": "T1038",
+    "name": "MITRE Technique 38"
+  },
+  {
+    "technique_id": "T1039",
+    "name": "MITRE Technique 39"
+  },
+  {
+    "technique_id": "T1040",
+    "name": "MITRE Technique 40"
+  }
+]

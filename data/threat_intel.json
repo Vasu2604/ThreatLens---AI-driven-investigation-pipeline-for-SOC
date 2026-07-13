@@ -1,0 +1,352 @@
+[
+  {
+    "ioc": "45.30.153.184",
+    "type": "file",
+    "threat_actor": "APT-5",
+    "reputation": "botnet",
+    "description": "Threat intel record 1"
+  },
+  {
+    "ioc": "45.243.247.14",
+    "type": "file",
+    "threat_actor": "APT-3",
+    "reputation": "malicious",
+    "description": "Threat intel record 2"
+  },
+  {
+    "ioc": "45.39.176.97",
+    "type": "domain",
+    "threat_actor": "APT-15",
+    "reputation": "botnet",
+    "description": "Threat intel record 3"
+  },
+  {
+    "ioc": "45.142.222.59",
+    "type": "file_hash",
+    "threat_actor": "APT-2",
+    "reputation": "ransomware",
+    "description": "Threat intel record 4"
+  },
+  {
+    "ioc": "45.175.66.148",
+    "type": "domain",
+    "threat_actor": "APT-10",
+    "reputation": "botnet",
+    "description": "Threat intel record 5"
+  },
+  {
+    "ioc": "45.223.155.107",
+    "type": "domain",
+    "threat_actor": "APT-2",
+    "reputation": "phishing",
+    "description": "Threat intel record 6"
+  },
+  {
+    "ioc": "45.136.126.9",
+    "type": "domain",
+    "threat_actor": "APT-10",
+    "reputation": "ransomware",
+    "description": "Threat intel record 7"
+  },
+  {
+    "ioc": "45.241.174.51",
+    "type": "file",
+    "threat_actor": "APT-13",
+    "reputation": "botnet",
+    "description": "Threat intel record 8"
+  },
+  {
+    "ioc": "45.237.149.181",
+    "type": "file_hash",
+    "threat_actor": "APT-8",
+    "reputation": "ransomware",
+    "description": "Threat intel record 9"
+  },
+  {
+    "ioc": "45.145.201.250",
+    "type": "file_hash",
+    "threat_actor": "APT-20",
+    "reputation": "phishing",
+    "description": "Threat intel record 10"
+  },
+  {
+    "ioc": "45.202.28.21",
+    "type": "file",
+    "threat_actor": "APT-13",
+    "reputation": "malicious",
+    "description": "Threat intel record 11"
+  },
+  {
+    "ioc": "45.116.139.115",
+    "type": "file",
+    "threat_actor": "APT-12",
+    "reputation": "botnet",
+    "description": "Threat intel record 12"
+  },
+  {
+    "ioc": "45.96.231.171",
+    "type": "file_hash",
+    "threat_actor": "APT-13",
+    "reputation": "malicious",
+    "description": "Threat intel record 13"
+  },
+  {
+    "ioc": "45.232.192.187",
+    "type": "file",
+    "threat_actor": "APT-9",
+    "reputation": "phishing",
+    "description": "Threat intel record 14"
+  },
+  {
+    "ioc": "45.73.54.99",
+    "type": "file_hash",
+    "threat_actor": "APT-20",
+    "reputation": "phishing",
+    "description": "Threat intel record 15"
+  },
+  {
+    "ioc": "45.134.102.16",
+    "type": "file",
+    "threat_actor": "APT-13",
+    "reputation": "botnet",
+    "description": "Threat intel record 16"
+  },
+  {
+    "ioc": "45.104.212.127",
+    "type": "file",
+    "threat_actor": "APT-10",
+    "reputation": "botnet",
+    "description": "Threat intel record 17"
+  },
+  {
+    "ioc": "45.11.119.119",
+    "type": "file_hash",
+    "threat_actor": "APT-3",
+    "reputation": "phishing",
+    "description": "Threat intel record 18"
+  },
+  {
+    "ioc": "45.40.202.251",
+    "type": "file",
+    "threat_actor": "APT-8",
+    "reputation": "botnet",
+    "description": "Threat intel record 19"
+  },
+  {
+    "ioc": "45.7.152.34",
+    "type": "ip",
+    "threat_actor": "APT-2",
+    "reputation": "botnet",
+    "description": "Threat intel record 20"
+  },
+  {
+    "ioc": "45.63.246.132",
+    "type": "ip",
+    "threat_actor": "APT-4",
+    "reputation": "ransomware",
+    "description": "Threat intel record 21"
+  },
+  {
+    "ioc": "45.240.75.237",
+    "type": "domain",
+    "threat_actor": "APT-14",
+    "reputation": "malicious",
+    "description": "Threat intel record 22"
+  },
+  {
+    "ioc": "45.213.190.117",
+    "type": "domain",
+    "threat_actor": "APT-12",
+    "reputation": "ransomware",
+    "description": "Threat intel record 23"
+  },
+  {
+    "ioc": "45.236.71.63",
+    "type": "ip",
+    "threat_actor": "APT-9",
+    "reputation": "ransomware",
+    "description": "Threat intel record 24"
+  },
+  {
+    "ioc": "45.109.60.85",
+    "type": "file_hash",
+    "threat_actor": "APT-2",
+    "reputation": "phishing",
+    "description": "Threat intel record 25"
+  },
+  {
+    "ioc": "45.15.31.134",
+    "type": "domain",
+    "threat_actor": "APT-13",
+    "reputation": "ransomware",
+    "description": "Threat intel record 26"
+  },
+  {
+    "ioc": "45.120.162.19",
+    "type": "domain",
+    "threat_actor": "APT-9",
+    "reputation": "botnet",
+    "description": "Threat intel record 27"
+  },
+  {
+    "ioc": "45.49.44.243",
+    "type": "file_hash",
+    "threat_actor": "APT-8",
+    "reputation": "ransomware",
+    "description": "Threat intel record 28"
+  },
+  {
+    "ioc": "45.245.192.200",
+    "type": "ip",
+    "threat_actor": "APT-3",
+    "reputation": "malicious",
+    "description": "Threat intel record 29"
+  },
+  {
+    "ioc": "45.192.117.37",
+    "type": "ip",
+    "threat_actor": "APT-20",
+    "reputation": "ransomware",
+    "description": "Threat intel record 30"
+  },
+  {
+    "ioc": "45.172.81.235",
+    "type": "ip",
+    "threat_actor": "APT-14",
+    "reputation": "malicious",
+    "description": "Threat intel record 31"
+  },
+  {
+    "ioc": "45.115.185.156",
+    "type": "domain",
+    "threat_actor": "APT-18",
+    "reputation": "phishing",
+    "description": "Threat intel record 32"
+  },
+  {
+    "ioc": "45.107.182.4",
+    "type": "domain",
+    "threat_actor": "APT-7",
+    "reputation": "botnet",
+    "description": "Threat intel record 33"
+  },
+  {
+    "ioc": "45.18.55.35",
+    "type": "file_hash",
+    "threat_actor": "APT-6",
+    "reputation": "malicious",
+    "description": "Threat intel record 34"
+  },
+  {
+    "ioc": "45.98.80.168",
+    "type": "ip",
+    "threat_actor": "APT-11",
+    "reputation": "malicious",
+    "description": "Threat intel record 35"
+  },
+  {
+    "ioc": "45.28.147.126",
+    "type": "ip",
+    "threat_actor": "APT-6",
+    "reputation": "phishing",
+    "description": "Threat intel record 36"
+  },
+  {
+    "ioc": "45.181.223.91",
+    "type": "ip",
+    "threat_actor": "APT-8",
+    "reputation": "ransomware",
+    "description": "Threat intel record 37"
+  },
+  {
+    "ioc": "45.60.92.180",
+    "type": "file_hash",
+    "threat_actor": "APT-10",
+    "reputation": "phishing",
+    "description": "Threat intel record 38"
+  },
+  {
+    "ioc": "45.213.247.164",
+    "type": "domain",
+    "threat_actor": "APT-7",
+    "reputation": "malicious",
+    "description": "Threat intel record 39"
+  },
+  {
+    "ioc": "45.23.15.225",
+    "type": "ip",
+    "threat_actor": "APT-16",
+    "reputation": "malicious",
+    "description": "Threat intel record 40"
+  },
+  {
+    "ioc": "45.1.52.26",
+    "type": "domain",
+    "threat_actor": "APT-14",
+    "reputation": "malicious",
+    "description": "Threat intel record 41"
+  },
+  {
+    "ioc": "45.95.55.245",
+    "type": "ip",
+    "threat_actor": "APT-3",
+    "reputation": "malicious",
+    "description": "Threat intel record 42"
+  },
+  {
+    "ioc": "45.121.215.235",
+    "type": "file_hash",
+    "threat_actor": "APT-17",
+    "reputation": "ransomware",
+    "description": "Threat intel record 43"
+  },
+  {
+    "ioc": "45.210.129.173",
+    "type": "ip",
+    "threat_actor": "APT-8",
+    "reputation": "phishing",
+    "description": "Threat intel record 44"
+  },
+  {
+    "ioc": "45.104.77.8",
+    "type": "file",
+    "threat_actor": "APT-14",
+    "reputation": "ransomware",
+    "description": "Threat intel record 45"
+  },
+  {
+    "ioc": "45.180.76.21",
+    "type": "domain",
+    "threat_actor": "APT-12",
+    "reputation": "ransomware",
+    "description": "Threat intel record 46"
+  },
+  {
+    "ioc": "45.38.91.165",
+    "type": "ip",
+    "threat_actor": "APT-1",
+    "reputation": "phishing",
+    "description": "Threat intel record 47"
+  },
+  {
+    "ioc": "45.102.83.213",
+    "type": "domain",
+    "threat_actor": "APT-18",
+    "reputation": "botnet",
+    "description": "Threat intel record 48"
+  },
+  {
+    "ioc": "45.228.182.110",
+    "type": "domain",
+    "threat_actor": "APT-3",
+    "reputation": "phishing",
+    "description": "Threat intel record 49"
+  },
+  {
+    "ioc": "45.16.189.131",
+    "type": "domain",
+    "threat_actor": "APT-2",
+    "reputation": "ransomware",
+    "description": "Threat intel record 50"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "cve_id": "CVE-2025-1001",
+    "product": "Windows Endpoint",
+    "severity": "high",
+    "description": "Security vulnerability 1"
+  },
+  {
+    "cve_id": "CVE-2025-1002",
+    "product": "OpenSSH",
+    "severity": "high",
+    "description": "Security vulnerability 2"
+  },
+  {
+    "cve_id": "CVE-2025-1003",
+    "product": "VPN Gateway",
+    "severity": "critical",
+    "description": "Security vulnerability 3"
+  },
+  {
+    "cve_id": "CVE-2025-1004",
+    "product": "OpenSSH",
+    "severity": "critical",
+    "description": "Security vulnerability 4"
+  },
+  {
+    "cve_id": "CVE-2025-1005",
+    "product": "VPN Gateway",
+    "severity": "high",
+    "description": "Security vulnerability 5"
+  },
+  {
+    "cve_id": "CVE-2025-1006",
+    "product": "VPN Gateway",
+    "severity": "medium",
+    "description": "Security vulnerability 6"
+  },
+  {
+    "cve_id": "CVE-2025-1007",
+    "product": "Apache",
+    "severity": "high",
+    "description": "Security vulnerability 7"
+  },
+  {
+    "cve_id": "CVE-2025-1008",
+    "product": "Windows Endpoint",
+    "severity": "high",
+    "description": "Security vulnerability 8"
+  },
+  {
+    "cve_id": "CVE-2025-1009",
+    "product": "VPN Gateway",
+    "severity": "high",
+    "description": "Security vulnerability 9"
+  },
+  {
+    "cve_id": "CVE-2025-1010",
+    "product": "Windows Endpoint",
+    "severity": "medium",
+    "description": "Security vulnerability 10"
+  },
+  {
+    "cve_id": "CVE-2025-1011",
+    "product": "OpenSSH",
+    "severity": "medium",
+    "description": "Security vulnerability 11"
+  },
+  {
+    "cve_id": "CVE-2025-1012",
+    "product": "VPN Gateway",
+    "severity": "medium",
+    "description": "Security vulnerability 12"
+  },
+  {
+    "cve_id": "CVE-2025-1013",
+    "product": "OpenSSH",
+    "severity": "high",
+    "description": "Security vulnerability 13"
+  },
+  {
+    "cve_id": "CVE-2025-1014",
+    "product": "OpenSSH",
+    "severity": "critical",
+    "description": "Security vulnerability 14"
+  },
+  {
+    "cve_id": "CVE-2025-1015",
+    "product": "OpenSSH",
+    "severity": "high",
+    "description": "Security vulnerability 15"
+  },
+  {
+    "cve_id": "CVE-2025-1016",
+    "product": "VPN Gateway",
+    "severity": "medium",
+    "description": "Security vulnerability 16"
+  },
+  {
+    "cve_id": "CVE-2025-1017",
+    "product": "Windows Endpoint",
+    "severity": "medium",
+    "description": "Security vulnerability 17"
+  },
+  {
+    "cve_id": "CVE-2025-1018",
+    "product": "Windows Endpoint",
+    "severity": "medium",
+    "description": "Security vulnerability 18"
+  },
+  {
+    "cve_id": "CVE-2025-1019",
+    "product": "Windows Endpoint",
+    "severity": "medium",
+    "description": "Security vulnerability 19"
+  },
+  {
+    "cve_id": "CVE-2025-1020",
+    "product": "Windows Endpoint",
+    "severity": "medium",
+    "description": "Security vulnerability 20"
+  },
+  {
+    "cve_id": "CVE-2025-1021",
+    "product": "VPN Gateway",
+    "severity": "high",
+    "description": "Security vulnerability 21"
+  },
+  {
+    "cve_id": "CVE-2025-1022",
+    "product": "Apache",
+    "severity": "medium",
+    "description": "Security vulnerability 22"
+  },
+  {
+    "cve_id": "CVE-2025-1023",
+    "product": "VPN Gateway",
+    "severity": "high",
+    "description": "Security vulnerability 23"
+  },
+  {
+    "cve_id": "CVE-2025-1024",
+    "product": "Windows Endpoint",
+    "severity": "medium",
+    "description": "Security vulnerability 24"
+  },
+  {
+    "cve_id": "CVE-2025-1025",
+    "product": "OpenSSH",
+    "severity": "medium",
+    "description": "Security vulnerability 25"
+  },
+  {
+    "cve_id": "CVE-2025-1026",
+    "product": "OpenSSH",
+    "severity": "critical",
+    "description": "Security vulnerability 26"
+  },
+  {
+    "cve_id": "CVE-2025-1027",
+    "product": "Apache",
+    "severity": "high",
+    "description": "Security vulnerability 27"
+  },
+  {
+    "cve_id": "CVE-2025-1028",
+    "product": "VPN Gateway",
+    "severity": "medium",
+    "description": "Security vulnerability 28"
+  },
+  {
+    "cve_id": "CVE-2025-1029",
+    "product": "OpenSSH",
+    "severity": "high",
+    "description": "Security vulnerability 29"
+  },
+  {
+    "cve_id": "CVE-2025-1030",
+    "product": "Apache",
+    "severity": "critical",
+    "description": "Security vulnerability 30"
+  },
+  {
+    "cve_id": "CVE-2025-1031",
+    "product": "OpenSSH",
+    "severity": "high",
+    "description": "Security vulnerability 31"
+  },
+  {
+    "cve_id": "CVE-2025-1032",
+    "product": "OpenSSH",
+    "severity": "critical",
+    "description": "Security vulnerability 32"
+  },
+  {
+    "cve_id": "CVE-2025-1033",
+    "product": "Apache",
+    "severity": "high",
+    "description": "Security vulnerability 33"
+  },
+  {
+    "cve_id": "CVE-2025-1034",
+    "product": "VPN Gateway",
+    "severity": "medium",
+    "description": "Security vulnerability 34"
+  },
+  {
+    "cve_id": "CVE-2025-1035",
+    "product": "Windows Endpoint",
+    "severity": "medium",
+    "description": "Security vulnerability 35"
+  },
+  {
+    "cve_id": "CVE-2025-1036",
+    "product": "Apache",
+    "severity": "high",
+    "description": "Security vulnerability 36"
+  },
+  {
+    "cve_id": "CVE-2025-1037",
+    "product": "OpenSSH",
+    "severity": "critical",
+    "description": "Security vulnerability 37"
+  },
+  {
+    "cve_id": "CVE-2025-1038",
+    "product": "Windows Endpoint",
+    "severity": "high",
+    "description": "Security vulnerability 38"
+  },
+  {
+    "cve_id": "CVE-2025-1039",
+    "product": "OpenSSH",
+    "severity": "critical",
+    "description": "Security vulnerability 39"
+  },
+  {
+    "cve_id": "CVE-2025-1040",
+    "product": "OpenSSH",
+    "severity": "high",
+    "description": "Security vulnerability 40"
+  },
+  {
+    "cve_id": "CVE-2025-1041",
+    "product": "Windows Endpoint",
+    "severity": "critical",
+    "description": "Security vulnerability 41"
+  },
+  {
+    "cve_id": "CVE-2025-1042",
+    "product": "OpenSSH",
+    "severity": "high",
+    "description": "Security vulnerability 42"
+  },
+  {
+    "cve_id": "CVE-2025-1043",
+    "product": "Windows Endpoint",
+    "severity": "medium",
+    "description": "Security vulnerability 43"
+  },
+  {
+    "cve_id": "CVE-2025-1044",
+    "product": "OpenSSH",
+    "severity": "high",
+    "description": "Security vulnerability 44"
+  },
+  {
+    "cve_id": "CVE-2025-1045",
+    "product": "VPN Gateway",
+    "severity": "critical",
+    "description": "Security vulnerability 45"
+  },
+  {
+    "cve_id": "CVE-2025-1046",
+    "product": "VPN Gateway",
+    "severity": "critical",
+    "description": "Security vulnerability 46"
+  },
+  {
+    "cve_id": "CVE-2025-1047",
+    "product": "OpenSSH",
+    "severity": "medium",
+    "description": "Security vulnerability 47"
+  },
+  {
+    "cve_id": "CVE-2025-1048",
+    "product": "OpenSSH",
+    "severity": "high",
+    "description": "Security vulnerability 48"
+  },
+  {
+    "cve_id": "CVE-2025-1049",
+    "product": "OpenSSH",
+    "severity": "medium",
+    "description": "Security vulnerability 49"
+  },
+  {
+    "cve_id": "CVE-2025-1050",
+    "product": "Windows Endpoint",
+    "severity": "critical",
+    "description": "Security vulnerability 50"
+  }
+]
